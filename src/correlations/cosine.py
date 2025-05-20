@@ -17,10 +17,8 @@ def cosine_calculation(cfg, dataset):
                     annotations.append(int(data['completions'][j]['annotations']["helpfulness"]["Rating"]))
         ann_scores = np.array(annotations)
 
-        # 코사인 유사도 계산
         cosine_similarity = np.dot(scores, ann_scores) / (np.linalg.norm(scores) * np.linalg.norm(ann_scores))
 
-        # 결과 출력
         new_data = data
         new_data['correlation'] = cosine_similarity
         new_data['average_score'] = np.mean(scores)

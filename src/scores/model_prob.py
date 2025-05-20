@@ -55,7 +55,7 @@ def compute_response_probability_batch(
     prompt_tok = tokenizer(
         prompts, 
         add_special_tokens=True, 
-        padding=True,  # 일단 개별로
+        padding=True, 
         truncation=True,
         return_tensors='pt'
     )

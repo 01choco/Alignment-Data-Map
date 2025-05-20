@@ -13,7 +13,11 @@ pip install -r requirements.txt
 ```
 Alignment-Data-Map/
 ├── src
-│   └── src/       
+│   ├── calculate
+│   ├── config # inference and data map config 
+│   ├── correlations
+│   ├── figure
+│   ├── score
 ├── README.md                  
 ├── requirements.txt            
 └── environment.yml         

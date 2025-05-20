@@ -4,7 +4,7 @@ from scipy.stats import entropy
 from scipy.spatial.distance import jensenshannon
 import json
 
-# 1. 확률 분포로 변환
+
 def normalize(data):
     total = sum(data)
     return [x / total for x in data]
