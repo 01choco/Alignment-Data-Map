@@ -1,0 +1,11 @@
+### model
+gpt_model: gpt-4o-2024-11-20
+
+### dataset
+dataset: openbmb/UltraFeedback
+start_point: 0
+max_data: 10000
+
+### sampling
+sample : True
+sample_size : 100

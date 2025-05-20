@@ -1,0 +1,3 @@
+split_data_path: st_ultra_full_proxy_cosine_fine-grained.jsonl
+output_filenames: ultra_full_test
+seed: 42
