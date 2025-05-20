@@ -18,11 +18,11 @@ def pearson_minmax_calculation(cfg, dataset):
 
         human_scores = np.array(annotations)
         
-        # Min-Max 정규화
+
         cosine_normalized = (scores - scores.min()) / (scores.max() - scores.min())
         human_normalized = (human_scores - human_scores.min()) / (human_scores.max() - human_scores.min())
 
-        # 피어슨 상관계수 계산
+
         pearson_corr = np.corrcoef(cosine_normalized, human_normalized)[0, 1]
         
         item['correlation'] = pearson_corr

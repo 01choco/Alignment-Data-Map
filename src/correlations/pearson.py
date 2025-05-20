@@ -17,7 +17,7 @@ def pearson_calculation(cfg, dataset):
 
         human_scores = np.array(annotations)
 
-        # 피어슨 상관계수 계산
+
         pearson_corr = np.corrcoef(scores, human_scores)[0, 1]
 
         item['correlation'] = pearson_corr
